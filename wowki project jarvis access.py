@@ -15,7 +15,7 @@ import uuid
 # =====================================
 # 🔑 BLYNK DETAILS
 # =====================================
-BLYNK_TOKEN = "0EHhayeGv0JLPHE98baO832SLzR52z3_" 
+BLYNK_TOKEN = "blynk_token" 
 def blynk_control(vpin, value):
     url = f"https://blynk.cloud/external/api/update?token={BLYNK_TOKEN}&{vpin}={value}"
     requests.get(url)
